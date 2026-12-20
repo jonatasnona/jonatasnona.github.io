@@ -1,48 +1,9 @@
 {
 	"login": "jonatasnona",
-	"fetchedAt": "2026-12-19T20:58:38.903Z",
+	"fetchedAt": "2026-12-20T21:13:39.825Z",
 	"source": "github-graphql",
 	"totalContributions": 1834,
 	"weeks": [
-		{
-			"days": [
-				{
-					"date": "2025-12-14",
-					"count": 0,
-					"level": "NONE"
-				},
-				{
-					"date": "2025-12-15",
-					"count": 6,
-					"level": "FIRST_QUARTILE"
-				},
-				{
-					"date": "2025-12-16",
-					"count": 1,
-					"level": "FIRST_QUARTILE"
-				},
-				{
-					"date": "2025-12-17",
-					"count": 3,
-					"level": "FIRST_QUARTILE"
-				},
-				{
-					"date": "2025-12-18",
-					"count": 4,
-					"level": "FIRST_QUARTILE"
-				},
-				{
-					"date": "2025-12-19",
-					"count": 6,
-					"level": "FIRST_QUARTILE"
-				},
-				{
-					"date": "2025-12-20",
-					"count": 0,
-					"level": "NONE"
-				}
-			]
-		},
 		{
 			"days": [
 				{
@@ -2066,6 +2027,15 @@
 				},
 				{
 					"date": "2026-12-19",
+					"count": 0,
+					"level": "NONE"
+				}
+			]
+		},
+		{
+			"days": [
+				{
+					"date": "2026-12-20",
 					"count": 0,
 					"level": "NONE"
 				}
